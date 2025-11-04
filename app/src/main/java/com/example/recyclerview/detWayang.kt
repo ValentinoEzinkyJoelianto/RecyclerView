@@ -10,15 +10,19 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.squareup.picasso.Picasso
 
+    private lateinit var _detFotoWayang : ImageView
+    private lateinit var _detNamaWayang : TextView
+    private lateinit var _detDetailWayang : TextView
+
 class detWayang : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_det_wayang)
 
-        val _detFotoWayang: ImageView = findViewById(R.id.detFotoWayang)
-        val _detNamaWayang: TextView = findViewById(R.id.detNamaWayang)
-        val _detDetailWayang: TextView = findViewById(R.id.detDetailWayang)
+        _detFotoWayang = findViewById(R.id.detFotoWayang)
+        _detNamaWayang = findViewById(R.id.detNamaWayang)
+        _detDetailWayang = findViewById(R.id.detDetailWayang)
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.detWayang)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
